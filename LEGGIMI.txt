@@ -1,0 +1,13 @@
+ORARI DI LAVORO — WEB APP PWA
+
+Contenuto: index.html, manifest.json, sw.js, icone.
+Dati: salvati localmente nel browser tramite localStorage. Nessun account o server dati.
+Installazione: pubblicare l'intera cartella su un hosting statico HTTPS (es. GitHub Pages), aprire l'URL in Safari su iPhone, Condividi > Aggiungi alla schermata Home.
+Offline: dopo la prima apertura online e il completamento del service worker, l'app shell è disponibile offline.
+Backup: usa Backup > Scarica backup. Conserva il JSON fuori dal telefono.
+
+Nota calcolo:
+- Ore previste = fascia tipica meno pausa standard.
+- Se la pausa personale non è indicata, viene sottratta la pausa standard sovrapposta alla fascia lavorata.
+- Straordinario = ore lavorate meno previste, compensato dalle assenze fino al massimo necessario a coprire il debito. L'eccedenza di ore di assenza non genera straordinario.
+- Festività: giornata non lavorata zero; se lavorata, tutto il tempo netto lavorato è straordinario.
